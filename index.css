@@ -1,0 +1,74 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body,html{
+    background-color: rgb(1, 24, 78);
+    height: 100vh;
+    width: 100vw;
+    color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    padding: 2vw;
+    box-shadow: 5px 5px 15px black;
+    box-sizing: border-box;
+    width: 40vw;
+    background-color: white;
+    border-radius: 1vw;
+}
+.screen{
+    display: none;
+}
+.active{
+    display: block;
+}
+.hr{
+    border: none;
+    height: 3px;
+    background-color: black;
+}
+#startscreen{
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+}
+#startscreen h1{
+    font-size: 25px;
+}
+#startscreen p{
+    font-size: 15px;
+    font-weight: 550;
+
+}
+#startscreen button{
+    width: 7vw;
+    height: 2.3vw;
+    padding: 10px;
+    font-weight: 600;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    text-decoration: none;
+    background-color: rgb(1, 24, 78);
+    color: white;
+    cursor: pointer;
+    transition:all 0.2s ease
+}
+#startscreen button:hover{
+    background-color: black;
+}
