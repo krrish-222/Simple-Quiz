@@ -8,26 +8,23 @@
 </head>
 <body>
     <div id="box">
-        <div id="startscreen" class="screen">
+        <div id="startscreen" class="screen active">
             <h1>Simple Quiz</h1>
             <p>Let's test your knowledge</p>
-            <button>Start Quiz</button>
+            <button id="startbutton">Start Quiz</button>
         </div>
 
-        <div id="quizscreen" class="screen active" >
+        <div id="quizscreen" class="screen" >
             <h1>Simple Quiz</h1>
-            <h2>1. Which is largest animal in the world?</h2>
-            <button class="answer">Shark</button>
-            <button class="answer">Blue whale</button>
-            <button class="answer">Elephant</button>
-            <button class="answer">Giraffe</button>
-            <button id="nextbutton">Next</button>
+            <h2 id="questionname">1. Which is largest animal in the world?</h2>
+            <div id="allanswers">
+                <!-- all answer buttons goes here -->
+            </div>
         </div>
 
-        <div id="endscreen" class="screen ">
-            <h1>Simple Quiz</h1>
-            <hr>
-            <h2>You scored 3 out of 4!</h2>
+        <div id="endscreen" class="screen">
+            <h1>Result!</h1>
+            <h2 id="result">You scored 3 out of 4!</h2>
             <button id="resetbutton">Play Again</button>
         </div>
     </div>

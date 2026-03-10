@@ -8,45 +8,42 @@ body,html{
     height: 100vh;
     width: 100vw;
     color: black;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family:'Courier New', Courier, monospace;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 #box{
-    display: flex;
-    justify-content: center;
-    align-items: center;
     height: auto;
-    padding: 2vw;
+    padding: 25px;
     box-shadow: 5px 5px 15px black;
     box-sizing: border-box;
-    width: 40vw;
+    width: 100%;
+    max-width: 500px;
     background-color: white;
     border-radius: 1vw;
+    position: relative;
+    overflow: hidden;
 }
 .screen{
     display: none;
 }
-.active{
-    display: block;
-}
-.hr{
-    border: none;
-    height: 3px;
-    background-color: black;
-}
-#startscreen{
-    
+.screen.active{
     display: flex;
     flex-direction: column;
+    align-items: center;
     justify-content: center;
+}
+#startscreen{
+    width: 100%;
     align-items: center;
     gap: 10px;
 
 }
 #startscreen h1{
     font-size: 25px;
+    color: rgb(1, 24, 78);
+    text-decoration: underline;
 }
 #startscreen p{
     font-size: 15px;
@@ -54,8 +51,8 @@ body,html{
 
 }
 #startscreen button{
-    width: 7vw;
-    height: 2.3vw;
+    width: 100px;
+    height: 30px;
     padding: 10px;
     font-weight: 600;
     border-radius: 5px;
@@ -67,8 +64,78 @@ body,html{
     background-color: rgb(1, 24, 78);
     color: white;
     cursor: pointer;
-    transition:all 0.2s ease
+    transition:all 0.2s ease;
+    align-self: center;
 }
 #startscreen button:hover{
     background-color: black;
+}
+
+/* quizcreen */
+
+
+#quizscreen h1{
+    font-size: 22px;
+    color: rgb(1, 24, 78);
+    text-decoration: underline;
+}
+#quizscreen h2{
+    margin-top: 15px;
+    font-size: 17px;
+    width: 100%;
+    text-align: left;
+}
+#allanswers{
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.answerbutton{
+    width: 100%;
+    height: 34px;
+    text-align: left;
+    padding-left: 10px;
+    border-radius: 10px;
+    font-size: 15px;
+    border: 2px black solid;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.answerbutton:hover{
+    background-color: grey;
+}
+.answerbutton.correct{
+    background-color: rgb(120, 250, 124);
+    border-color: rgb(0, 0, 0);
+}
+.answerbutton.incorrect{
+    background-color: rgb(243, 95, 95);
+    border-color: rgb(2, 1, 1);
+}
+
+#endscreen{
+    gap: 10px;
+}
+#endscreen h1{
+    font-size: 25px;
+    color: rgb(1, 24, 78);
+    text-decoration: underline;
+}
+#endscreen h2{
+    font-size: 17px;
+    font-weight: 600;
+}
+#endscreen button{
+    height: 30px;
+    width: 90px;
+    padding: 5px;
+    background-color: rgb(1, 24, 78);
+    color: white;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 3px;
+    border: none;
 }
