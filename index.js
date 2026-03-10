@@ -98,10 +98,10 @@ const resetbutton = document.getElementById(`resetbutton`);
 const startscreen = document.getElementById(`startscreen`);
 const quizscreen = document.getElementById(`quizscreen`);
 const endscreen = document.getElementById(`endscreen`);
-
-startbutton.addEventListener(`click`,showques);
 let currentquestionindex=0;
 let score=0;
+startbutton.addEventListener(`click`,showques);
+
 function showques(){
     allanswersdiv.innerHTML=``;
     startbutton.disabled=true;
@@ -116,7 +116,6 @@ function showques(){
         answerbutton.classList.add(`answerbutton`);
         answerbutton.textContent=options[key].text;
         answerbutton.dataset.correct=options[key].correct;
-        console.log(answerbutton)
         allanswersdiv.append(answerbutton)
     }
     startbutton.disabled=false;
@@ -124,6 +123,7 @@ function showques(){
 allanswersdiv.addEventListener(`click`,selectanswer)
 
 function selectanswer(e){
+    if(e.target.tagName===`DIV`) return;
     const answers=document.querySelectorAll(`.answerbutton`)
     answers.forEach((ans)=>{
         ans.disabled=true;
@@ -144,9 +144,9 @@ function selectanswer(e){
         })
     }
     setTimeout(() => {
-        if(currentquestionindex<quizQuestions.length){
-            showques();
+        if(currentquestionindex<quizQuestions.length-1){
             currentquestionindex++;
+            showques();
         }
         else{
             showresult();
@@ -158,7 +158,7 @@ function selectanswer(e){
 function showresult(){
         endscreen.classList.add(`active`);
         quizscreen.classList.remove(`active`);
-        result.textContent=`You scored ${score} out of ${quizQuestions.length}`;
+        result.textContent=`You scored ${score} out of ${quizQuestions.length}!`;
 }
 
 resetbutton.addEventListener(`click`,()=>{
